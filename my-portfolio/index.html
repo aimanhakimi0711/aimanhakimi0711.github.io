@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[MUHAMMAD AIMAN HAKIMI BIN AHMAD YUSOFF] — Data Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">&lt;[KIMIEE]/&gt;</a>
+      <nav class="nav-links">
+        <a href="#about">01 / About</a>
+        <a href="#projects">02 / Projects</a>
+        <a href="#education">03 / Education</a>
+        <a href="#skills">04 / Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- 01 / HERO & ABOUT -->
+    <section id="about" class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">01 / ABOUT ME</span>
+        <h1>Hi, I'm <span class="accent">MUHAMMAD AIMAN HAKIMI BIN AHMAD YUSOFF</span>.</h1>
+        <p class="lead">
+          First-year Bachelor of Computer Science (Data Engineering) student at
+          <strong>Universiti Teknologi Malaysia (UTM)</strong>. I build structured data pipelines,
+          algorithmic solutions, and clean web interfaces.
+        </p>
+
+        <div class="meta-grid">
+          <div class="meta-box">
+            <span class="meta-label">BASED IN</span>
+            <span class="meta-value">Johor Bahru, MY</span>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">PROGRAM</span>
+            <span class="meta-value">CS (Data Engineering)</span>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">CORE STACK</span>
+            <span class="meta-value">C++, Python, SQL, Git</span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Interactive Work</a>
+          <button id="copyEmailBtn" class="btn btn-secondary" data-email="mahahmadyusoff.email@graduate.utm.my">
+            Copy Email
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <!-- Replace src with your actual photo filename e.g. profile.jpg -->
+        <div class="avatar-frame">
+          <img src="passportphoto.jpg" alt="Profile Photo" />
+        </div>
+        <div class="status-pill">
+          <span class="dot"></span> Open to Internships & Collaborations
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / INTERACTIVE PROJECTS & CASE STUDIES -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">02 / SELECTED WORK & REFLECTIONS</span>
+          <h2>Click Any Card to Open Full Breakdown</h2>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="filter-bar" role="tablist">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="data">Data Engineering</button>
+          <button class="filter-btn" data-filter="dev">Programming & Web</button>
+          <button class="filter-btn" data-filter="industry">Industry Talks</button>
+        </div>
+      </div>
+
+      <!-- Cards injected dynamically from script.js -->
+      <div id="projectGrid" class="project-grid"></div>
+    </section>
+
+    <!-- 03 / EDUCATION -->
+    <section id="education" class="section">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">03 / ACADEMIC PATH</span>
+          <h2>Education</h2>
+        </div>
+      </div>
+
+      <div class="timeline-grid">
+        <article class="card">
+          <span class="badge">2026 – Present</span>
+          <h3>Universiti Teknologi Malaysia (UTM)</h3>
+          <p class="subtitle">Bachelor of Computer Science (Data Engineering) with Honours</p>
+          <p class="muted">Focus: Data pipelines, algorithmic problem solving, database systems, and software engineering fundamentals.</p>
+        </article>
+
+        <article class="card">
+          <span class="badge">2025 – 2026</span>
+          <h3>Matriculation / Pre-University</h3>
+          <p class="subtitle">Science & Computer Science Track</p>
+          <p class="muted">Built core foundations in mathematics, structured programming, and analytical reasoning.</p>
+        </article>
+
+        <article class="card">
+          <span class="badge">2020 – 2024</span>
+          <h3>Secondary School (SPM)</h3>
+          <p class="subtitle">Pure Science Stream</p>
+          <p class="muted">Active in STEM competitions, team leadership, and athletics.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 / INTERACTIVE SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">04 / CAPABILITIES</span>
+          <h2>Technical Stack</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="card">
+          <h3>Data & Analytics</h3>
+          <ul class="skill-list">
+            <li>ETL / ELT Concepts & Workflow Orchestration</li>
+            <li>SQL & Relational Data Modeling</li>
+            <li>Python (Data Manipulation & Scripting)</li>
+            <li>Data Cleaning & Pipeline Documentation</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Programming & Algorithms</h3>
+          <ul class="skill-list">
+            <li>C++ (Competitive Programming & Problem Solving)</li>
+            <li>Computational Thinking & System Design</li>
+            <li>HTML5, Modern CSS Grid/Flexbox & JavaScript</li>
+            <li>Modular Code & Debugging</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Tools & Workflow</h3>
+          <ul class="skill-list">
+            <li>Git, GitHub & GitHub Pages Deployment</li>
+            <li>VS Code & Linux CLI Basics</li>
+            <li>Figma Wireframing & Technical Presentations</li>
+            <li>Team Collaboration & Agile Task Tracking</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 [MUHAMMAD AIMAN HAKIMI BIN AHMAD YUSOFF]. Built with clean HTML, CSS & JS on GitHub Pages.</p>
+      <div class="footer-links">
+        <a href="https://github.com/aimanhakimi0711" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/aiman-hakimi-a9323b2b6/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- POPOUT MODAL OVERLAY -->
+  <div id="projectModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-window" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-topbar">
+        <span id="modalTag" class="badge">CATEGORY</span>
+        <div class="modal-controls">
+          <button id="prevProjectBtn" class="icon-btn" title="Previous (Left Arrow)">← Prev</button>
+          <button id="nextProjectBtn" class="icon-btn" title="Next (Right Arrow)">Next →</button>
+          <button id="closeModalBtn" class="icon-btn close-btn" title="Close (Esc)">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div id="modalBanner" class="modal-banner"></div>
+        <h2 id="modalTitle">Project Title</h2>
+        <p id="modalMeta" class="modal-meta"></p>
+
+        <div id="modalStack" class="tag-row"></div>
+
+        <div class="modal-sections">
+          <div>
+            <h4>01. Overview & Context</h4>
+            <p id="modalOverview"></p>
+          </div>
+          <div>
+            <h4>02. Architecture / Execution</h4>
+            <p id="modalExecution"></p>
+          </div>
+          <div>
+            <h4>03. Key Outcomes & Takeaways</h4>
+            <ul id="modalTakeaways" class="takeaway-list"></ul>
+          </div>
+        </div>
+
+        <div id="modalLinks" class="modal-footer-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
